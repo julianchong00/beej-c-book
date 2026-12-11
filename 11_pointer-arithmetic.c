@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 
 // Subtraction in pointers
 //
@@ -88,8 +89,4 @@ int main(void)
 
     printf("%s %d\n", s, my_strlen(s)); // Works!
     printf("%s %d\n", t, my_strlen(t)); // Works, too!
-
-    // 11.3 void Pointers
-
-    //
 }
